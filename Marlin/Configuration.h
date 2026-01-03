@@ -1168,7 +1168,7 @@
  * Override with M92
  *                                      X, Y, Z [, I [, J [, K...]]], E0 [, E1[, E2...]]
  */
-#define DEFAULT_AXIS_STEPS_PER_UNIT   { 99.94, 80.12, 800.1, 911 }
+#define DEFAULT_AXIS_STEPS_PER_UNIT   { 100.15, 80.78, 803.31, 820 }
 
 /**
  * Default Max Feed Rate (linear=mm/s, rotational=°/s)
